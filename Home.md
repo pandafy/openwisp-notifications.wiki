@@ -1,1 +1,1 @@
-Welcome to the openwisp-notifications wiki!
+It seems like you have stumbled upon the Wiki page of OpenWISP Notifications. You can find tutorials and other similar content here which could not find a place in the main documentation.
