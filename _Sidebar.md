@@ -1,2 +1,1 @@
-- How Tos
-  - Update Site object
+- [How Tos](https://github.com/pandafy/openwisp-notifications/wiki#how-tos)
