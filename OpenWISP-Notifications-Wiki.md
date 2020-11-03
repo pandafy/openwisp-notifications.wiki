@@ -1,0 +1,1 @@
+It seems like you have stumbled upon the Wiki page of [OpenWISP Notifications](https://github.com/openwisp/openwisp-notifications). You can find tutorials and other similar content here which could not find a place in the main documentation.
