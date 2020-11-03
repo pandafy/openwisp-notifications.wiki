@@ -2,4 +2,4 @@ It seems like you have stumbled upon the Wiki page of OpenWISP Notifications. Yo
 
 # How Tos
 
-- [How to update site object?](/how-tos/Update-Site-Object)
+- [How to update site object?](wiki/Update-Site-Object)
